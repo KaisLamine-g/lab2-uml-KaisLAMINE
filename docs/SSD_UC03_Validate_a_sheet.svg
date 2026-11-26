@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 1402" width="1100" height="1402" font-family="Segoe UI, Arial, sans-serif">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#1d1f27"/></marker><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#1d1f27" stroke-width="1.4"/></marker></defs>
+<rect width="1100" height="1402" fill="#ffffff"/>
+<text x="550.0" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#1d1f27">SSD — UC-03 « Validate a sheet »</text>
+<text x="550.0" y="56" text-anchor="middle" font-size="13" fill="#6b7080">Système vu comme une boîte noire — scénario principal, alternatives A/B/C et exceptions</text>
+<line x1="130" y1="150" x2="130" y2="1372" stroke="#6b7080" stroke-width="1.3" stroke-dasharray="6 5"/>
+<line x1="420" y1="150" x2="420" y2="1372" stroke="#6b7080" stroke-width="1.3" stroke-dasharray="6 5"/>
+<line x1="730" y1="150" x2="730" y2="1372" stroke="#6b7080" stroke-width="1.3" stroke-dasharray="6 5"/>
+<line x1="975" y1="150" x2="975" y2="1372" stroke="#6b7080" stroke-width="1.3" stroke-dasharray="6 5"/>
+<circle cx="130" cy="90" r="9" fill="none" stroke="#1d1f27" stroke-width="2"/>
+<line x1="130" y1="99" x2="130" y2="124" stroke="#1d1f27" stroke-width="2"/>
+<line x1="115" y1="108" x2="145" y2="108" stroke="#1d1f27" stroke-width="2"/>
+<line x1="130" y1="124" x2="118" y2="142" stroke="#1d1f27" stroke-width="2"/>
+<line x1="130" y1="124" x2="142" y2="142" stroke="#1d1f27" stroke-width="2"/>
+<rect x="68" y="146" width="124" height="20" fill="#ffffff"/>
+<text x="130" y="160" text-anchor="middle" font-size="14" font-weight="700" fill="#1d1f27">Reviewer</text>
+<text x="730" y="76" text-anchor="middle" font-size="12" font-style="italic" fill="#6b7080">«external system»</text>
+<circle cx="730" cy="90" r="9" fill="none" stroke="#1d1f27" stroke-width="2"/>
+<line x1="730" y1="99" x2="730" y2="124" stroke="#1d1f27" stroke-width="2"/>
+<line x1="715" y1="108" x2="745" y2="108" stroke="#1d1f27" stroke-width="2"/>
+<line x1="730" y1="124" x2="718" y2="142" stroke="#1d1f27" stroke-width="2"/>
+<line x1="730" y1="124" x2="742" y2="142" stroke="#1d1f27" stroke-width="2"/>
+<rect x="668" y="146" width="124" height="20" fill="#ffffff"/>
+<text x="730" y="160" text-anchor="middle" font-size="14" font-weight="700" fill="#1d1f27">Notification Service</text>
+<circle cx="975" cy="90" r="9" fill="none" stroke="#1d1f27" stroke-width="2"/>
+<line x1="975" y1="99" x2="975" y2="124" stroke="#1d1f27" stroke-width="2"/>
+<line x1="960" y1="108" x2="990" y2="108" stroke="#1d1f27" stroke-width="2"/>
+<line x1="975" y1="124" x2="963" y2="142" stroke="#1d1f27" stroke-width="2"/>
+<line x1="975" y1="124" x2="987" y2="142" stroke="#1d1f27" stroke-width="2"/>
+<rect x="913" y="146" width="124" height="20" fill="#ffffff"/>
+<text x="975" y="160" text-anchor="middle" font-size="14" font-weight="700" fill="#1d1f27">Contributor</text>
+<text x="420" y="76" text-anchor="middle" font-size="12" font-style="italic" fill="#6b7080">«system»</text>
+<rect x="340" y="84" width="160" height="46" rx="6" fill="#f1eefc" stroke="#5b3fd1" stroke-width="2"/>
+<text x="420" y="113" text-anchor="middle" font-size="15" font-weight="700" fill="#1d1f27">:KnowVault</text>
+<line x1="130" y1="208" x2="418" y2="208" stroke="#1d1f27" stroke-width="1.6" marker-end="url(#ar)"/>
+<text x="275.0" y="201" text-anchor="middle" font-size="13" fill="#1d1f27">1. openReviewQueue(domain)</text>
+<line x1="420" y1="248" x2="132" y2="248" stroke="#1d1f27" stroke-width="1.6" stroke-dasharray="7 5" marker-end="url(#ao)"/>
+<text x="275.0" y="241" text-anchor="middle" font-size="13" fill="#1d1f27">reviewQueue(pendingSheets)</text>
+<line x1="130" y1="288" x2="418" y2="288" stroke="#1d1f27" stroke-width="1.6" marker-end="url(#ar)"/>
+<text x="275.0" y="281" text-anchor="middle" font-size="13" fill="#1d1f27">2. openSheet(sheetId)</text>
+<rect x="96" y="338" width="220.6" height="18" fill="#ffffff"/>
+<text x="100" y="351" font-size="12.5" fill="#1d1f27">[sheet assigned to this Reviewer]</text>
+<line x1="420" y1="378" x2="132" y2="378" stroke="#1d1f27" stroke-width="1.6" stroke-dasharray="7 5" marker-end="url(#ao)"/>
+<text x="275.0" y="371" text-anchor="middle" font-size="13" fill="#1d1f27">sheetPreview(content, author, history)</text>
+<line x1="30" y1="400" x2="1075" y2="400" stroke="#6b7080" stroke-width="1.2" stroke-dasharray="8 5"/>
+<rect x="96" y="408" width="385.59999999999997" height="18" fill="#ffffff"/>
+<text x="100" y="421" font-size="12.5" fill="#1d1f27">[insufficient rights: sheet outside the Reviewer's domain]</text>
+<line x1="420" y1="448" x2="132" y2="448" stroke="#1d1f27" stroke-width="1.6" stroke-dasharray="7 5" marker-end="url(#ao)"/>
+<text x="275.0" y="441" text-anchor="middle" font-size="13" fill="#1d1f27">accessDenied()</text>
+<line x1="30" y1="470" x2="1075" y2="470" stroke="#6b7080" stroke-width="1.2" stroke-dasharray="8 5"/>
+<rect x="96" y="478" width="286.59999999999997" height="18" fill="#ffffff"/>
+<text x="100" y="491" font-size="12.5" fill="#1d1f27">[edit conflict: sheet changed or withdrawn]</text>
+<line x1="420" y1="518" x2="132" y2="518" stroke="#1d1f27" stroke-width="1.6" stroke-dasharray="7 5" marker-end="url(#ao)"/>
+<text x="275.0" y="511" text-anchor="middle" font-size="13" fill="#1d1f27">conflict(currentState)</text>
+<rect x="30" y="310" width="1045" height="234" fill="none" stroke="#6b7080" stroke-width="1.4"/>
+<path d="M30 310 H68 V324 L60 332 H30 Z" fill="#eef0f5" stroke="#6b7080" stroke-width="1.4"/>
+<text x="38" y="326" font-size="12.5" font-weight="700" fill="#1d1f27">alt</text>
+<rect x="70" y="560" width="250" height="40" rx="4" fill="#fff8e1" stroke="#d9a400" stroke-width="1.2"/>
+<text x="78" y="576" font-size="11.5" fill="#1d1f27">3. The Reviewer checks quality</text>
+<text x="78" y="590" font-size="11.5" fill="#1d1f27">and absence of confidential information</text>
+<line x1="130" y1="628" x2="418" y2="628" stroke="#1d1f27" stroke-width="1.6" marker-end="url(#ar)"/>
+<text x="275.0" y="621" text-anchor="middle" font-size="13" fill="#1d1f27">4. setVisibility(allowedDomains, roles)</text>
+<line x1="420" y1="668" x2="132" y2="668" stroke="#1d1f27" stroke-width="1.6" stroke-dasharray="7 5" marker-end="url(#ao)"/>
+<text x="275.0" y="661" text-anchor="middle" font-size="13" fill="#1d1f27">visibilityRecorded</text>
+<rect x="96" y="718" width="154.6" height="18" fill="#ffffff"/>
+<text x="100" y="731" font-size="12.5" fill="#1d1f27">[5. decision = publish]</text>
+<line x1="130" y1="758" x2="418" y2="758" stroke="#1d1f27" stroke-width="1.6" marker-end="url(#ar)"/>
+<text x="275.0" y="751" text-anchor="middle" font-size="13" fill="#1d1f27">publishSheet(sheetId)</text>
+<line x1="420" y1="798" x2="728" y2="798" stroke="#1d1f27" stroke-width="1.6" marker-end="url(#ar)"/>
+<text x="575.0" y="791" text-anchor="middle" font-size="13" fill="#1d1f27">6-7. notifyFollowers(domain, sheetId)</text>
+<rect x="116" y="848" width="227.2" height="18" fill="#ffffff"/>
+<text x="120" y="861" font-size="12.5" fill="#1d1f27">[Notification Service unreachable]</text>
+<line x1="420" y1="888" x2="132" y2="888" stroke="#1d1f27" stroke-width="1.6" stroke-dasharray="7 5" marker-end="url(#ao)"/>
+<text x="275.0" y="881" text-anchor="middle" font-size="13" fill="#1d1f27">notice: notifications queued for retry</text>
+<rect x="50" y="820" width="1005" height="94" fill="none" stroke="#6b7080" stroke-width="1.4"/>
+<path d="M50 820 H88 V834 L80 842 H50 Z" fill="#eef0f5" stroke="#6b7080" stroke-width="1.4"/>
+<text x="58" y="836" font-size="12.5" font-weight="700" fill="#1d1f27">opt</text>
+<line x1="420" y1="944" x2="132" y2="944" stroke="#1d1f27" stroke-width="1.6" stroke-dasharray="7 5" marker-end="url(#ao)"/>
+<text x="275.0" y="937" text-anchor="middle" font-size="13" fill="#1d1f27">8. confirmation(status = Published)</text>
+<line x1="30" y1="966" x2="1075" y2="966" stroke="#6b7080" stroke-width="1.2" stroke-dasharray="8 5"/>
+<rect x="96" y="974" width="240.39999999999998" height="18" fill="#ffffff"/>
+<text x="100" y="987" font-size="12.5" fill="#1d1f27">[Alt. A: decision = request changes]</text>
+<line x1="130" y1="1014" x2="418" y2="1014" stroke="#1d1f27" stroke-width="1.6" marker-end="url(#ar)"/>
+<text x="275.0" y="1007" text-anchor="middle" font-size="13" fill="#1d1f27">requestChanges(sheetId, comment)</text>
+<line x1="420" y1="1054" x2="728" y2="1054" stroke="#1d1f27" stroke-width="1.6" marker-end="url(#ar)"/>
+<text x="575.0" y="1047" text-anchor="middle" font-size="13" fill="#1d1f27">notifyContributor(sheetId, comment)</text>
+<line x1="730" y1="1094" x2="973" y2="1094" stroke="#1d1f27" stroke-width="1.6" marker-end="url(#ar)"/>
+<text x="852.5" y="1087" text-anchor="middle" font-size="13" fill="#1d1f27">notification(changes requested, comment)</text>
+<line x1="420" y1="1134" x2="132" y2="1134" stroke="#1d1f27" stroke-width="1.6" stroke-dasharray="7 5" marker-end="url(#ao)"/>
+<text x="275.0" y="1127" text-anchor="middle" font-size="13" fill="#1d1f27">confirmation(status = Changes requested)</text>
+<line x1="30" y1="1156" x2="1075" y2="1156" stroke="#6b7080" stroke-width="1.2" stroke-dasharray="8 5"/>
+<rect x="96" y="1164" width="181.0" height="18" fill="#ffffff"/>
+<text x="100" y="1177" font-size="12.5" fill="#1d1f27">[Alt. B: decision = reject]</text>
+<line x1="130" y1="1204" x2="418" y2="1204" stroke="#1d1f27" stroke-width="1.6" marker-end="url(#ar)"/>
+<text x="275.0" y="1197" text-anchor="middle" font-size="13" fill="#1d1f27">rejectSheet(sheetId, reason)</text>
+<line x1="420" y1="1244" x2="728" y2="1244" stroke="#1d1f27" stroke-width="1.6" marker-end="url(#ar)"/>
+<text x="575.0" y="1237" text-anchor="middle" font-size="13" fill="#1d1f27">notifyContributor(sheetId, reason)</text>
+<line x1="730" y1="1284" x2="973" y2="1284" stroke="#1d1f27" stroke-width="1.6" marker-end="url(#ar)"/>
+<text x="852.5" y="1277" text-anchor="middle" font-size="13" fill="#1d1f27">notification(rejected, reason)</text>
+<line x1="420" y1="1324" x2="132" y2="1324" stroke="#1d1f27" stroke-width="1.6" stroke-dasharray="7 5" marker-end="url(#ao)"/>
+<text x="275.0" y="1317" text-anchor="middle" font-size="13" fill="#1d1f27">confirmation(status = Rejected)</text>
+<rect x="30" y="690" width="1045" height="660" fill="none" stroke="#6b7080" stroke-width="1.4"/>
+<path d="M30 690 H68 V704 L60 712 H30 Z" fill="#eef0f5" stroke="#6b7080" stroke-width="1.4"/>
+<text x="38" y="706" font-size="12.5" font-weight="700" fill="#1d1f27">alt</text>
+</svg>
